@@ -1,0 +1,17 @@
+{
+  "VIP-DEMO-2026": {
+    "owner": "体验演示客户",
+    "credits": 10,
+    "used": 0
+  },
+  "PRO-STORE-888": {
+    "owner": "付费商家月卡",
+    "credits": 100,
+    "used": 0
+  },
+  "AI-167FE7A6": {
+    "owner": "新付费商家",
+    "credits": 49,
+    "used": 1
+  }
+}
